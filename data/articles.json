@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "id": "EFRR5L2AKRDXFFLYUGDKISXUZE",
+      "url": "https://www.chosun.com/national/nie/japanese/2026/11/30/EFRR5L2AKRDXFFLYUGDKISXUZE/",
+      "date": "2026-11-30",
+      "title": "[입에 착착 붙는 일본어] 날씨가 버티다, (비가 오지 않고) 날씨가 유지되다",
+      "status": "error",
+      "attempts": 1,
+      "images": [
+        "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/3PSL76HZWRG4PNLNCXATN2RHTU.jpg"
+      ],
+      "error": "HTTPError"
+    },
+    {
       "id": "63X5WYX6TFG5XNELDZMZ5AX3EY",
       "url": "https://www.chosun.com/national/nie/japanese/2026/11/27/63X5WYX6TFG5XNELDZMZ5AX3EY/",
       "date": "2026-11-27",
@@ -328983,9 +328995,9 @@
     }
   ],
   "coverage": {
-    "discovered_at": "2026-11-27T23:09:48.252911+09:00",
+    "discovered_at": "2026-11-30T23:10:32.720164+09:00",
     "first_date": "2003-11-11",
-    "latest_date": "2026-11-27",
-    "feed_count": 5903
+    "latest_date": "2026-11-30",
+    "feed_count": 5904
   }
 }
