@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "id": "JGFNRCT73BDKHMD4P4QHYO4I6M",
+      "url": "https://www.chosun.com/national/nie/japanese/2026/12/01/JGFNRCT73BDKHMD4P4QHYO4I6M/",
+      "date": "2026-12-01",
+      "title": "[입에 착착 붙는 일본어] 정확히 짚어내다",
+      "status": "error",
+      "attempts": 1,
+      "images": [
+        "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/LXYET3LG65HKXCH2TI3B44QCLI.jpg"
+      ],
+      "error": "HTTPError"
+    },
+    {
       "id": "EFRR5L2AKRDXFFLYUGDKISXUZE",
       "url": "https://www.chosun.com/national/nie/japanese/2026/11/30/EFRR5L2AKRDXFFLYUGDKISXUZE/",
       "date": "2026-11-30",
@@ -328995,9 +329007,9 @@
     }
   ],
   "coverage": {
-    "discovered_at": "2026-11-30T23:10:32.720164+09:00",
+    "discovered_at": "2026-12-01T23:12:07.736461+09:00",
     "first_date": "2003-11-11",
-    "latest_date": "2026-11-30",
-    "feed_count": 5904
+    "latest_date": "2026-12-01",
+    "feed_count": 5905
   }
 }
