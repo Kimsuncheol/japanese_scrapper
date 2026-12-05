@@ -5,12 +5,88 @@
       "url": "https://www.chosun.com/national/nie/japanese/2026/12/04/EPMHCZBJCJHNZFBIQY47W5JXRQ/",
       "date": "2026-12-04",
       "title": "[입에 착착 붙는 일본어] 제쳐 두다, 짐짓 모르는 체하다",
-      "status": "error",
-      "attempts": 1,
+      "status": "ready",
+      "attempts": 2,
       "images": [
         "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/3R3S7VUXNBENLNYCNJ4F777EPQ.jpg"
       ],
-      "error": "HTTPError"
+      "lesson": {
+        "expressions": [
+          {
+            "japanese": "棚に上げる",
+            "reading": "たなにあげる",
+            "translation": "제쳐 두다, 짐짓 모르는 체하다",
+            "explanation": "「棚に上げる」(제쳐 두다, 짐짓 모르는 체하다)에서 「棚」는 ‘선반’, 「上げる」는 ‘(위로) 올리다, 얹다’라는 뜻으로, 직역하면 ‘선반에 얹다’라는 의미다. 전하여 자신의 문제나 책임을 제쳐 두고 타인의 잘못만 지적하는 상황에서 쓴다.",
+            "examples": [
+              {
+                "japanese": "伊藤さん、さっきの演奏で音程が外れてましたよ。",
+                "reading": "いとうさん、さっきのえんそうでおんていがはずれてましたよ。",
+                "translation": "이토 씨, 조금 전의 연주에서 음정이 안 맞았어요."
+              },
+              {
+                "japanese": "森さんだってミスしてましたよ。自分のミスは棚に上げて、人のせいにしないでください。",
+                "reading": "もりさんだってミスしてましたよ。じぶんのミスはたなにあげて、ひとのせいにしないでください。",
+                "translation": "모리 씨도 실수했어요. 자신의 실수는 제쳐 두고 남 탓하지 마세요."
+              }
+            ]
+          }
+        ],
+        "vocabulary": [
+          {
+            "japanese": "さっきの＋명사",
+            "reading": "",
+            "translation": "아까의, 조금 전의",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "外れる",
+            "reading": "はずれる",
+            "translation": "안 맞다, 빗나가다",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "～だって",
+            "reading": "",
+            "translation": "～도 (또한)",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "ミス",
+            "reading": "",
+            "translation": "미스, 실수",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "人",
+            "reading": "ひと",
+            "translation": "남, 타인",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "～せい",
+            "reading": "",
+            "translation": "～탓",
+            "explanation": "",
+            "examples": []
+          }
+        ],
+        "notes": [
+          "さっきの＋명사 — 아까의, 조금 전의",
+          "外れる (はずれる) — 안 맞다, 빗나가다",
+          "～だって — ～도 (또한)",
+          "ミス — 미스, 실수",
+          "人 (ひと) — 남, 타인",
+          "～せい — ～탓"
+        ],
+        "uncertain_text": []
+      },
+      "model": "ChatGPT (visual transcription)",
+      "processed_at": "2026-12-06T01:35:01.164281+09:00"
     },
     {
       "id": "UUU4GMO2SJAR7LZMWPKZZAFLQA",
