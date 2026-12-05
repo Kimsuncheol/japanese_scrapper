@@ -103,3 +103,23 @@ def test_removed_transcription_options_rejected(monkeypatch):
     with pytest.raises(SystemExit) as exc:
         cli.main()
     assert exc.value.code == 2
+
+
+def test_discovery_checkpoints_new_articles_even_when_feed_fails(tmp_path, monkeypatch):
+    import sys
+    from scraper import cli
+
+    monkeypatch.setenv('DATA_PATH', str(tmp_path / 'archive.json'))
+    previous_coverage = {'latest_date': '2026-10-22', 'feed_count': 1}
+    storage.write({'articles': [], 'coverage': previous_coverage})
+    new = {'id': 'new', 'url': 'https://www.chosun.com/new', 'date': '2026-10-23', 'status': 'pending'}
+
+    def interrupted_feed():
+        yield new
+        raise ValueError('Feed stopped early')
+
+    monkeypatch.setattr(cli, 'discover', interrupted_feed)
+    monkeypatch.setattr(sys, 'argv', ['scraper'])
+    with pytest.raises(SystemExit, match='Discovery stopped after 1 articles'):
+        cli.main()
+    assert storage.read() == {'articles': [new], 'coverage': previous_coverage}

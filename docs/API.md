@@ -96,7 +96,7 @@ Illustrative lesson shape (not an actual article response):
 
 ### Coverage object
 
-After discovery, `coverage` contains `discovered_at` (ISO 8601 timestamp with Seoul offset), `first_date` and `latest_date` (publication dates in the stored archive, or `null` if empty), and `feed_count` (integer count of eligible entries yielded by that discovery). Discovery coverage does not imply that every image has been transcribed.
+After a complete discovery pass, `coverage` contains `discovered_at` (ISO 8601 timestamp with Seoul offset), `first_date` and `latest_date` (publication dates in the archive at the end of that pass, or `null` if empty), and `feed_count` (integer count of eligible entries yielded by that pass). An interrupted pass can add pending records to `articles` and increase `discovered` while `coverage` still reports the last complete pass. For example, a checkpointed pending article dated December 5 can appear in the response while `coverage.latest_date` still reports December 4. Transcription status is reported per article.
 
 ## Health
 

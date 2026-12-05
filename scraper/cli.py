@@ -1,6 +1,7 @@
 import argparse
 from datetime import datetime
 from dotenv import load_dotenv
+from requests import RequestException
 
 from . import storage
 from .source import SEOUL, discover
@@ -17,10 +18,16 @@ def main():
     data = storage.read()
     existing = {a['url']: a for a in data['articles']}
     count = 0
-    for item in discover():
-        existing.setdefault(item['url'], item)
-        count += 1
-    data['articles'] = sorted(existing.values(), key=lambda a: (a['date'], a['id']), reverse=True)
+    try:
+        for item in discover():
+            if item['url'] not in existing:
+                existing[item['url']] = item
+                data['articles'] = sorted(existing.values(), key=article_order, reverse=True)
+                storage.write(data)
+            count += 1
+    except (RequestException, ValueError, KeyError, TypeError) as error:
+        raise SystemExit(f'Discovery stopped after {count} articles ({type(error).__name__}).') from None
+    data['articles'] = sorted(existing.values(), key=article_order, reverse=True)
     dates = [a['date'] for a in data['articles']]
     data['coverage'] = {'discovered_at': datetime.now(SEOUL).isoformat(),
                         'first_date': min(dates) if dates else None,
@@ -34,6 +41,10 @@ def main():
             result = process(data, [latest], workers=1)
             if result['failures']:
                 raise SystemExit(1)
+
+
+def article_order(article):
+    return article['date'], article['id']
 
 
 if __name__ == '__main__':

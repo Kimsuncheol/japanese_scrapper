@@ -16,7 +16,7 @@ If `.env` already exists, preserve it. Model credentials are required only when 
 
 ## Historical coverage and URL analysis
 
-The live public Japanese-section feed reported **5,878** articles on October 24, 2026, spanning **2003-11-11 through 2026-10-23** in Asia/Seoul. October 24 is a Saturday: the latest available lesson was Friday's. These are the earliest/latest entries found in the current feed, not proof that no earlier print lessons exist.
+The live public Japanese-section feed reported **5,908** articles on December 6, 2026, spanning **2003-11-11 through 2026-12-04** in Asia/Seoul. December 6 was a Sunday, and the latest published entry in the feed was Friday's.
 
 Two observed URL families:
 
