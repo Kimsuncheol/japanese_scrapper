@@ -450,36 +450,303 @@
       "url": "https://www.chosun.com/national/nie/japanese/2026/11/27/63X5WYX6TFG5XNELDZMZ5AX3EY/",
       "date": "2026-11-27",
       "title": "[입에 착착 붙는 일본어] 날씨가 점점 나빠지다",
-      "status": "error",
-      "attempts": 1,
+      "status": "ready",
+      "attempts": 2,
       "images": [
         "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/UVPOMHMG4VFK7MDRNKMTE7IXBU.jpg"
       ],
-      "error": "HTTPError"
+      "lesson": {
+        "expressions": [
+          {
+            "japanese": "天気が下り坂だ",
+            "reading": "てんきがくだりざかだ",
+            "translation": "날씨가 점점 나빠지다",
+            "explanation": "「天気が下り坂だ」는 ‘날씨가 점점 나빠지다’라는 뜻이다. 「天気」는 ‘날씨’, 「下り坂」는 ‘내리막길, 상태가 점점 나빠지는 형세’를 의미하며, 여기서는 날씨가 점차 나빠지는 상황을 나타낸다.",
+            "examples": [
+              {
+                "japanese": "週末にかけて、天気が下り坂ですね。",
+                "reading": "しゅうまつにかけて、てんきがくだりざかですね。",
+                "translation": "주말에 걸쳐 날씨가 점점 나빠지겠네요."
+              },
+              {
+                "japanese": "土曜に予定してたピクニックは、日にちを変更しましょうか。",
+                "reading": "どようによていしてたピクニックは、ひにちをへんこうしましょうか。",
+                "translation": "토요일로 예정했던 피크닉은 날짜를 변경할까요?"
+              },
+              {
+                "japanese": "その方が、よさそうですね。",
+                "reading": "そのほうが、よさそうですね。",
+                "translation": "그 편이 좋을 것 같네요."
+              }
+            ]
+          }
+        ],
+        "vocabulary": [
+          {
+            "japanese": "～にかけて",
+            "reading": "",
+            "translation": "～에 걸쳐",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "土曜",
+            "reading": "どよう",
+            "translation": "토요(일)",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "ピクニック",
+            "reading": "",
+            "translation": "피크닉",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "日にち",
+            "reading": "ひにち",
+            "translation": "날, 날짜",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "～ましょうか",
+            "reading": "",
+            "translation": "～할까요?",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "よさそうだ",
+            "reading": "",
+            "translation": "좋을 것 같다",
+            "explanation": "",
+            "examples": []
+          }
+        ],
+        "notes": [
+          "～にかけて — ～에 걸쳐",
+          "土曜 (どよう) — 토요(일)",
+          "ピクニック — 피크닉",
+          "日にち (ひにち) — 날, 날짜",
+          "～ましょうか — ～할까요?",
+          "よさそうだ — 좋을 것 같다"
+        ],
+        "uncertain_text": []
+      },
+      "model": "ChatGPT (visual transcription)",
+      "processed_at": "2026-12-06T13:21:29.170067+09:00"
     },
     {
       "id": "QDGCEUSVFRGH5KHXGP4SJUAZS4",
       "url": "https://www.chosun.com/national/nie/japanese/2026/11/26/QDGCEUSVFRGH5KHXGP4SJUAZS4/",
       "date": "2026-11-26",
       "title": "[입에 착착 붙는 일본어] 보물을 가지고도 썩힘",
-      "status": "error",
-      "attempts": 1,
+      "status": "ready",
+      "attempts": 2,
       "images": [
         "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/BQPTAOQ5FZBL3KT6JOT6F3B7XI.jpg"
       ],
-      "error": "HTTPError"
+      "lesson": {
+        "expressions": [
+          {
+            "japanese": "宝の持ち腐れ",
+            "reading": "たからのもちぐされ",
+            "translation": "보물을 가지고도 썩힘",
+            "explanation": "「宝の持ち腐れ」는 직역하면 ‘보물을 가지고도 썩힘’이라는 뜻으로, 훌륭한 재능이나 좋은 물건을 가지고 있으면서도 제대로 활용하지 못하는 상태를 나타내는 관용표현이다. 「宝」는 ‘보물, 보배’, 「持ち腐れ」는 ‘가지고 있으면서도 활용하지 못함’이라는 의미다.",
+            "examples": [
+              {
+                "japanese": "会社からもらった新型のタブレット、まだ使っていないんですか。",
+                "reading": "かいしゃからもらったしんがたのタブレット、まだつかっていないんですか。",
+                "translation": "회사에서 받은 신형 태블릿, 아직 안 쓰고 있어요?"
+              },
+              {
+                "japanese": "あ、使い方がよくわからなくて。",
+                "reading": "あ、つかいかたがよくわからなくて。",
+                "translation": "아, 사용법을 잘 몰라서요."
+              },
+              {
+                "japanese": "それは、宝の持ち腐れですね。",
+                "reading": "それは、たからのもちぐされですね。",
+                "translation": "그건 보물을 가지고도 썩히는 셈이네요."
+              }
+            ]
+          }
+        ],
+        "vocabulary": [
+          {
+            "japanese": "もらう",
+            "reading": "",
+            "translation": "(남에게) 받다",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "タブレット",
+            "reading": "",
+            "translation": "태블릿",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "使う",
+            "reading": "つかう",
+            "translation": "쓰다, 사용하다",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "使い方",
+            "reading": "つかいかた",
+            "translation": "사용법",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "よく",
+            "reading": "",
+            "translation": "잘",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "わかる",
+            "reading": "",
+            "translation": "알다, 이해하다",
+            "explanation": "",
+            "examples": []
+          }
+        ],
+        "notes": [
+          "もらう — (남에게) 받다",
+          "タブレット — 태블릿",
+          "使う (つかう) — 쓰다, 사용하다",
+          "使い方 (つかいかた) — 사용법",
+          "よく — 잘",
+          "わかる — 알다, 이해하다"
+        ],
+        "uncertain_text": []
+      },
+      "model": "ChatGPT (visual transcription)",
+      "processed_at": "2026-12-06T13:21:29.711761+09:00"
     },
     {
       "id": "CVRAX77SARDDNNFIXICTW643RA",
       "url": "https://www.chosun.com/national/nie/japanese/2026/11/25/CVRAX77SARDDNNFIXICTW643RA/",
       "date": "2026-11-25",
       "title": "[입에 착착 붙는 일본어] 뜨거운 물에 담가 두다",
-      "status": "error",
-      "attempts": 1,
+      "status": "ready",
+      "attempts": 2,
       "images": [
         "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/LQEMJUDDEBGQVB6GT64VSGAL3A.jpg"
       ],
-      "error": "HTTPError"
+      "lesson": {
+        "expressions": [
+          {
+            "japanese": "お湯に漬けておく",
+            "reading": "おゆにつけておく",
+            "translation": "뜨거운 물에 담가 두다",
+            "explanation": "「お湯に漬けておく」는 ‘뜨거운 물에 담가 두다’라는 뜻으로, 「お湯」는 ‘뜨거운 물’, 「漬ける」는 ‘(액체 속에) 담그다’, 「～ておく」는 ‘～해 놓다[두다]’라는 의미다.",
+            "examples": [
+              {
+                "japanese": "どうしたんですか。",
+                "reading": "どうしたんですか。",
+                "translation": "무슨 일이에요?"
+              },
+              {
+                "japanese": "あ、どうしても瓶のふたが開かないんです。",
+                "reading": "あ、どうしてもびんのふたがあかないんです。",
+                "translation": "아, 아무리 해도 병뚜껑이 열리지 않아요."
+              },
+              {
+                "japanese": "力ずくで開けるよりお湯に漬けておくと、すぐ開きますよ。",
+                "reading": "ちからずくであけるよりおゆにつけておくと、すぐあきますよ。",
+                "translation": "억지로 힘을 써서 여는 것보다 뜨거운 물에 담가 두면 금방 열려요."
+              }
+            ]
+          }
+        ],
+        "vocabulary": [
+          {
+            "japanese": "どうした",
+            "reading": "",
+            "translation": "어떻게, 무슨",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "どうしても",
+            "reading": "",
+            "translation": "아무리 해도",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "瓶",
+            "reading": "びん",
+            "translation": "병",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "ふた",
+            "reading": "",
+            "translation": "뚜껑",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "開く",
+            "reading": "あく",
+            "translation": "열리다",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "力ずく",
+            "reading": "ちからずく",
+            "translation": "있는 힘을 다하여 함",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "開ける",
+            "reading": "あける",
+            "translation": "열다",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "～より",
+            "reading": "",
+            "translation": "～보다",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "すぐ",
+            "reading": "",
+            "translation": "곧, 즉시, 바로",
+            "explanation": "",
+            "examples": []
+          }
+        ],
+        "notes": [
+          "どうした — 어떻게, 무슨",
+          "どうしても — 아무리 해도",
+          "瓶 (びん) — 병",
+          "ふた — 뚜껑",
+          "開く (あく) — 열리다",
+          "力ずく (ちからずく) — 있는 힘을 다하여 함",
+          "開ける (あける) — 열다",
+          "～より — ～보다",
+          "すぐ — 곧, 즉시, 바로"
+        ],
+        "uncertain_text": []
+      },
+      "model": "ChatGPT (visual transcription)",
+      "processed_at": "2026-12-06T13:21:30.416471+09:00"
     },
     {
       "id": "YQ6JQAVPWNHI5EX2R5HLBRPXVU",
