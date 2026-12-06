@@ -93,48 +93,357 @@
       "url": "https://www.chosun.com/national/nie/japanese/2026/12/03/UUU4GMO2SJAR7LZMWPKZZAFLQA/",
       "date": "2026-12-03",
       "title": "[입에 착착 붙는 일본어] 환상의 세계로 이끌다",
-      "status": "error",
-      "attempts": 1,
+      "status": "ready",
+      "attempts": 2,
       "images": [
         "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/OWHYGGQUOVHV7FMKG4PYGOL2BU.jpg"
       ],
-      "error": "HTTPError"
+      "lesson": {
+        "expressions": [
+          {
+            "japanese": "幻想の世界へといざなう",
+            "reading": "げんそうのせかいへといざなう",
+            "translation": "환상의 세계로 이끌다",
+            "explanation": "「幻想の世界へといざなう」는 ‘환상의 세계로 이끌다’라는 뜻으로, 「幻想」는 ‘환상’, 「世界」는 ‘세계’, 「～へと」는 ‘～로, ～을 향해’, 「いざなう」는 ‘권유하다, 권하다, 이끌다’라는 의미다.",
+            "examples": [
+              {
+                "japanese": "素晴らしい朗読でしたね。",
+                "reading": "すばらしいろうどくでしたね。",
+                "translation": "훌륭한 낭독이었죠?"
+              },
+              {
+                "japanese": "ええ、まるで私たちを幻想の世界へといざなうような心地になりました。",
+                "reading": "ええ、まるでわたしたちをげんそうのせかいへといざなうようなここちになりました。",
+                "translation": "네, 마치 우리를 환상의 세계로 이끄는 듯한 기분이 들었어요."
+              }
+            ]
+          }
+        ],
+        "vocabulary": [
+          {
+            "japanese": "素晴らしい",
+            "reading": "すばらしい",
+            "translation": "멋지다, 훌륭하다",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "まるで",
+            "reading": "",
+            "translation": "마치",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "～たち",
+            "reading": "",
+            "translation": "～들",
+            "explanation": "사람이나 생물을 나타내는 말에 붙어",
+            "examples": []
+          },
+          {
+            "japanese": "～ような",
+            "reading": "",
+            "translation": "～인 듯한",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "心地",
+            "reading": "ここち",
+            "translation": "기분, 심정, 느낌",
+            "explanation": "주로 어떤 환경이나 상황에서 느끼는 감각을 나타냄",
+            "examples": []
+          },
+          {
+            "japanese": "명사＋になる",
+            "reading": "",
+            "translation": "～이 되다",
+            "explanation": "",
+            "examples": []
+          }
+        ],
+        "notes": [
+          "素晴らしい (すばらしい) — 멋지다, 훌륭하다",
+          "まるで — 마치",
+          "～たち — ～들 — 사람이나 생물을 나타내는 말에 붙어",
+          "～ような — ～인 듯한",
+          "心地 (ここち) — 기분, 심정, 느낌 — 주로 어떤 환경이나 상황에서 느끼는 감각을 나타냄",
+          "명사＋になる — ～이 되다"
+        ],
+        "uncertain_text": []
+      },
+      "model": "ChatGPT (visual transcription)",
+      "processed_at": "2026-12-06T12:46:56.614936+09:00"
     },
     {
       "id": "OAKSLWMMKBB6FKTVI3ETQY4CHQ",
       "url": "https://www.chosun.com/national/nie/japanese/2026/12/02/OAKSLWMMKBB6FKTVI3ETQY4CHQ/",
       "date": "2026-12-02",
       "title": "[입에 착착 붙는 일본어] 주제넘다, 건방지다",
-      "status": "error",
-      "attempts": 1,
+      "status": "ready",
+      "attempts": 2,
       "images": [
         "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/Z2QSUC4UVNDGBMHIG6ZAGTXFR4.jpg"
       ],
-      "error": "HTTPError"
+      "lesson": {
+        "expressions": [
+          {
+            "japanese": "おこがましい",
+            "reading": "おこがましい",
+            "translation": "주제넘다, 건방지다",
+            "explanation": "「おこがましい」는 ‘주제넘다, 건방지다’라는 뜻의 い형용사다. 상대방에게 조언이나 칭찬, 부탁 등을 하기에 앞서 보통 「おこがましいですが」(주제넘습니다만)의 형태로 써서 겸손함을 나타낸다.",
+            "examples": [
+              {
+                "japanese": "田中さんも何か意見があったら、話してください。",
+                "reading": "たなかさんもなにかいけんがあったら、はなしてください。",
+                "translation": "다나카 씨도 뭔가 의견이 있으면 얘기해 주세요."
+              },
+              {
+                "japanese": "新米の私が口を出すなんて、おこがましいのですが、一言申し上げます。",
+                "reading": "しんまいのわたしがくちをだすなんて、おこがましいのですが、ひとこともうしあげます。",
+                "translation": "신참인 제가 말참견을 하다니 주제넘은 일이지만, 한 말씀 드리겠습니다."
+              }
+            ]
+          }
+        ],
+        "vocabulary": [
+          {
+            "japanese": "何か",
+            "reading": "なにか",
+            "translation": "무엇인가, 뭔가",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "新米",
+            "reading": "しんまい",
+            "translation": "신참",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "口を出す",
+            "reading": "くちをだす",
+            "translation": "(남의 이야기에 중뿔나게) 말참견하다",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "～なんて",
+            "reading": "",
+            "translation": "～하다니",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "一言",
+            "reading": "ひとこと",
+            "translation": "일언, 한마디 말",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "申し上げる",
+            "reading": "もうしあげる",
+            "translation": "말씀드리다",
+            "explanation": "「言う」(말하다)의 겸양어",
+            "examples": []
+          }
+        ],
+        "notes": [
+          "何か (なにか) — 무엇인가, 뭔가",
+          "新米 (しんまい) — 신참",
+          "口を出す (くちをだす) — (남의 이야기에 중뿔나게) 말참견하다",
+          "～なんて — ～하다니",
+          "一言 (ひとこと) — 일언, 한마디 말",
+          "申し上げる (もうしあげる) — 말씀드리다 — 「言う」(말하다)의 겸양어"
+        ],
+        "uncertain_text": []
+      },
+      "model": "ChatGPT (visual transcription)",
+      "processed_at": "2026-12-06T12:46:56.934186+09:00"
     },
     {
       "id": "JGFNRCT73BDKHMD4P4QHYO4I6M",
       "url": "https://www.chosun.com/national/nie/japanese/2026/12/01/JGFNRCT73BDKHMD4P4QHYO4I6M/",
       "date": "2026-12-01",
       "title": "[입에 착착 붙는 일본어] 정확히 짚어내다",
-      "status": "error",
-      "attempts": 1,
+      "status": "ready",
+      "attempts": 2,
       "images": [
         "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/LXYET3LG65HKXCH2TI3B44QCLI.jpg"
       ],
-      "error": "HTTPError"
+      "lesson": {
+        "expressions": [
+          {
+            "japanese": "いみじくも言い当てる",
+            "reading": "いみじくもいいあてる",
+            "translation": "정확히 짚어내다",
+            "explanation": "「いみじくも言い当てる」는 ‘정확히 짚어내다’라는 뜻으로, 어떤 사실이나 문제의 핵심을 확실하게 지적하거나 표현할 때 쓴다. 「いみじくも」는 ‘적절하게, 교묘하게, 매우 훌륭하게’라는 뜻의 부사이며, 「言い当てる」는 ‘알아맞히다, 짚어내다’라는 뜻의 동사다.",
+            "examples": [
+              {
+                "japanese": "新部長って、なかなかの切れ者ですね。",
+                "reading": "しんぶちょうって、なかなかのきれものですね。",
+                "translation": "신임 부장님은 상당한 수완가시네요."
+              },
+              {
+                "japanese": "ええ、赴任早々、現状の課題をいみじくも言い当てましたからね。",
+                "reading": "ええ、ふにんそうそう、げんじょうのかだいをいみじくもいいあてましたからね。",
+                "translation": "네, 부임하자마자 현재 상황의 문제점을 정확히 짚어냈으니까요."
+              }
+            ]
+          }
+        ],
+        "vocabulary": [
+          {
+            "japanese": "～って",
+            "reading": "",
+            "translation": "～이란, ～은",
+            "explanation": "서술 제목의",
+            "examples": []
+          },
+          {
+            "japanese": "なかなかの＋명사",
+            "reading": "",
+            "translation": "상당한",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "切れ者",
+            "reading": "きれもの",
+            "translation": "수완가",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "～早々",
+            "reading": "そうそう",
+            "translation": "～하자마자, ～하자 곧",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "現状",
+            "reading": "げんじょう",
+            "translation": "현상, 현재의 상태나 상황",
+            "explanation": "",
+            "examples": []
+          }
+        ],
+        "notes": [
+          "～って — ～이란, ～은 — 서술 제목의",
+          "なかなかの＋명사 — 상당한",
+          "切れ者 (きれもの) — 수완가",
+          "～早々 (そうそう) — ～하자마자, ～하자 곧",
+          "現状 (げんじょう) — 현상, 현재의 상태나 상황"
+        ],
+        "uncertain_text": []
+      },
+      "model": "ChatGPT (visual transcription)",
+      "processed_at": "2026-12-06T12:46:57.248424+09:00"
     },
     {
       "id": "EFRR5L2AKRDXFFLYUGDKISXUZE",
       "url": "https://www.chosun.com/national/nie/japanese/2026/11/30/EFRR5L2AKRDXFFLYUGDKISXUZE/",
       "date": "2026-11-30",
       "title": "[입에 착착 붙는 일본어] 날씨가 버티다, (비가 오지 않고) 날씨가 유지되다",
-      "status": "error",
-      "attempts": 1,
+      "status": "ready",
+      "attempts": 2,
       "images": [
         "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/3PSL76HZWRG4PNLNCXATN2RHTU.jpg"
       ],
-      "error": "HTTPError"
+      "lesson": {
+        "expressions": [
+          {
+            "japanese": "天気がもつ",
+            "reading": "てんきがもつ",
+            "translation": "날씨가 버티다, (비가 오지 않고) 날씨가 유지되다",
+            "explanation": "「天気がもつ」는 ‘날씨가 버티다, (비가 오지 않고) 날씨가 유지되다’라는 뜻으로, 비가 오지 않고 현재의 날씨가 당분간 지속되는 것을 나타낸다. 「天気」는 ‘날씨’, 이때의 「もつ」는 ‘(어떤 상태가) 오래가다, 지속되다’라는 의미로 쓰였다.",
+            "examples": [
+              {
+                "japanese": "少し雲が厚くなってきましたね。",
+                "reading": "すこしくもがあつくなってきましたね。",
+                "translation": "구름이 조금 짙어졌네요."
+              },
+              {
+                "japanese": "そのうち、雨が降り出すかもしれませんね。",
+                "reading": "そのうち、あめがふりだすかもしれませんね。",
+                "translation": "곧 비가 내리기 시작할지도 모르겠네요."
+              },
+              {
+                "japanese": "行事が終わるまで、天気がもってくれればいいですね。",
+                "reading": "ぎょうじがおわるまで、てんきがもってくれればいいですね。",
+                "translation": "행사가 끝날 때까지 날씨가 유지되면 좋겠네요."
+              }
+            ]
+          }
+        ],
+        "vocabulary": [
+          {
+            "japanese": "雲",
+            "reading": "くも",
+            "translation": "구름",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "厚い",
+            "reading": "あつい",
+            "translation": "두텁다",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "～てくる",
+            "reading": "",
+            "translation": "(점차) ～해지다",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "そのうち",
+            "reading": "",
+            "translation": "곧, 머지않아",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "降り出す",
+            "reading": "ふりだす",
+            "translation": "(비·눈 등이) 내리기 시작하다",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "～かもしれない",
+            "reading": "",
+            "translation": "～일지도 모른다",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "～てくれる",
+            "reading": "",
+            "translation": "～해 주다",
+            "explanation": "",
+            "examples": []
+          }
+        ],
+        "notes": [
+          "雲 (くも) — 구름",
+          "厚い (あつい) — 두텁다",
+          "～てくる — (점차) ～해지다",
+          "そのうち — 곧, 머지않아",
+          "降り出す (ふりだす) — (비·눈 등이) 내리기 시작하다",
+          "～かもしれない — ～일지도 모른다",
+          "～てくれる — ～해 주다"
+        ],
+        "uncertain_text": []
+      },
+      "model": "ChatGPT (visual transcription)",
+      "processed_at": "2026-12-06T12:46:57.575382+09:00"
     },
     {
       "id": "63X5WYX6TFG5XNELDZMZ5AX3EY",
