@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "id": "WH3ERTUF35ESJP3UGTCDD7B77A",
+      "url": "https://www.chosun.com/national/nie/japanese/2026/12/07/WH3ERTUF35ESJP3UGTCDD7B77A/",
+      "date": "2026-12-07",
+      "title": "[입에 착착 붙는 일본어] 짐 싸기를 끝내다, 짐을 다 싸다",
+      "status": "error",
+      "attempts": 1,
+      "images": [
+        "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/4MVFI56FV5HTXDWJAIIFOOLV3Y.jpg"
+      ],
+      "error": "HTTPError"
+    },
+    {
       "id": "EPMHCZBJCJHNZFBIQY47W5JXRQ",
       "url": "https://www.chosun.com/national/nie/japanese/2026/12/04/EPMHCZBJCJHNZFBIQY47W5JXRQ/",
       "date": "2026-12-04",
@@ -329695,9 +329707,9 @@
     }
   ],
   "coverage": {
-    "discovered_at": "2026-12-04T23:09:58.120366+09:00",
+    "discovered_at": "2026-12-07T23:10:08.311417+09:00",
     "first_date": "2003-11-11",
-    "latest_date": "2026-12-04",
-    "feed_count": 5908
+    "latest_date": "2026-12-07",
+    "feed_count": 5909
   }
 }
