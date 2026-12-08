@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "id": "BSXXWMHFPZEKRJTEYKUBWBF3LI",
+      "url": "https://www.chosun.com/national/nie/japanese/2026/12/08/BSXXWMHFPZEKRJTEYKUBWBF3LI/",
+      "date": "2026-12-08",
+      "title": "[입에 착착 붙는 일본어] (기계나 시스템 등에) 문제가 발생하다, 이상이 생기다",
+      "status": "error",
+      "attempts": 1,
+      "images": [
+        "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/PR5ENWWJ4FHDLJDSGAG3IIBGPE.jpg"
+      ],
+      "error": "HTTPError"
+    },
+    {
       "id": "WH3ERTUF35ESJP3UGTCDD7B77A",
       "url": "https://www.chosun.com/national/nie/japanese/2026/12/07/WH3ERTUF35ESJP3UGTCDD7B77A/",
       "date": "2026-12-07",
@@ -329707,9 +329719,9 @@
     }
   ],
   "coverage": {
-    "discovered_at": "2026-12-07T23:10:08.311417+09:00",
+    "discovered_at": "2026-12-08T23:09:52.664812+09:00",
     "first_date": "2003-11-11",
-    "latest_date": "2026-12-07",
+    "latest_date": "2026-12-08",
     "feed_count": 5909
   }
 }
