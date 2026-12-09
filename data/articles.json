@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "id": "F7I6H7JR6NG7BIESFV7GJSTMZ4",
+      "url": "https://www.chosun.com/national/nie/japanese/2026/12/09/F7I6H7JR6NG7BIESFV7GJSTMZ4/",
+      "date": "2026-12-09",
+      "title": "[입에 착착 붙는 일본어] 물을 채우다",
+      "status": "error",
+      "attempts": 1,
+      "images": [
+        "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/NSM2DZGC6ZHA3DTWJ4YQLI5Z3Y.jpg"
+      ],
+      "error": "HTTPError"
+    },
+    {
       "id": "BSXXWMHFPZEKRJTEYKUBWBF3LI",
       "url": "https://www.chosun.com/national/nie/japanese/2026/12/08/BSXXWMHFPZEKRJTEYKUBWBF3LI/",
       "date": "2026-12-08",
@@ -329719,9 +329731,9 @@
     }
   ],
   "coverage": {
-    "discovered_at": "2026-12-08T23:09:52.664812+09:00",
+    "discovered_at": "2026-12-09T23:11:28.458704+09:00",
     "first_date": "2003-11-11",
-    "latest_date": "2026-12-08",
-    "feed_count": 5909
+    "latest_date": "2026-12-09",
+    "feed_count": 5911
   }
 }
