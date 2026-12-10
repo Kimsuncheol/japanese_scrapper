@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "id": "PYYQSI6QY5H5TNGZ75ZBJBI3JI",
+      "url": "https://www.chosun.com/national/nie/japanese/2026/12/10/PYYQSI6QY5H5TNGZ75ZBJBI3JI/",
+      "date": "2026-12-10",
+      "title": "[입에 착착 붙는 일본어] 회의실을 확보하다",
+      "status": "error",
+      "attempts": 1,
+      "images": [
+        "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/RDDYCQD6AJDHPNAGPOAG6ZJA6U.jpg"
+      ],
+      "error": "HTTPError"
+    },
+    {
       "id": "F7I6H7JR6NG7BIESFV7GJSTMZ4",
       "url": "https://www.chosun.com/national/nie/japanese/2026/12/09/F7I6H7JR6NG7BIESFV7GJSTMZ4/",
       "date": "2026-12-09",
@@ -329731,9 +329743,9 @@
     }
   ],
   "coverage": {
-    "discovered_at": "2026-12-09T23:11:28.458704+09:00",
+    "discovered_at": "2026-12-10T23:12:06.141613+09:00",
     "first_date": "2003-11-11",
-    "latest_date": "2026-12-09",
-    "feed_count": 5911
+    "latest_date": "2026-12-10",
+    "feed_count": 5912
   }
 }
