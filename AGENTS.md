@@ -13,6 +13,7 @@
 - Keep new discoveries pending until extraction. Preserve existing lessons and model provenance. Do not add model API calls without explicit authorization.
 - Persist progress atomically after every article. Failed articles must remain retryable. Never mark archive transcription complete based on discovery alone.
 - Mirror validated ready lessons into Firestore project `jlpt-practice-20a4e`, collection `japanese_lessons`, using publisher IDs. Keep existing JLPT collections untouched. Use keyless GitHub Workload Identity; never commit credential files. Never delete Firebase lessons during sync.
-- Render Free serves the app; GitHub Actions owns weekday 23:00 Asia/Seoul ingestion and commits durable JSON. Do not add an in-process scheduler to sleeping Free instances.
+- Send validated complete lessons to the existing LinguaLoop PostgreSQL catalog through the dedicated Cloud Run job after the scheduled archive save.
+- Render Free serves the app; GitHub Actions owns daily 23:00 Asia/Seoul ingestion and commits durable JSON. Do not add an in-process scheduler to sleeping Free instances.
 - Before handoff run `.venv/bin/python -m pytest`. Use mocks for normal tests; live model calls are explicit smoke checks.
 - After making changes, run the required checks, commit the task's changes with a descriptive message, and push to the deployment branch so Render automatically redeploys. Verify that deployment succeeds and `/health` responds successfully before handoff. Proceed without asking for confirmation unless the user explicitly asks to keep changes local. Never include secrets or unrelated changes in the commit; report any blocked push or deployment accurately.

@@ -1,7 +1,7 @@
 name: Daily Japanese lessons
 on:
   schedule:
-    - cron: '0 14 * * 1-5' # 23:00 Asia/Seoul, Monday–Friday
+    - cron: '0 14 * * *' # 23:00 Asia/Seoul every day
   workflow_dispatch:
     inputs:
       sync_only:
@@ -56,3 +56,6 @@ jobs:
             git pull --rebase origin "$GITHUB_REF_NAME"
             git push origin "HEAD:$GITHUB_REF_NAME"
           fi
+      - name: Start LinguaLoop PostgreSQL sync
+        if: ${{ !cancelled() && steps.firebase_auth.outcome == 'success' && steps.save.outcome == 'success' }}
+        run: python -m scraper.run_postgres_job

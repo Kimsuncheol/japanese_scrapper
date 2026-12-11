@@ -56,3 +56,35 @@ def test_invalid_schema_cannot_be_marked_ready(monkeypatch):
     monkeypatch.setattr(vision.requests, 'post', post)
     with pytest.raises(ValueError):
         vision.extract(['image'])
+
+
+@pytest.mark.parametrize('missing', ['meaning', 'example', 'example_translation', 'vocabulary', 'uncertainty'])
+def test_incomplete_lesson_cannot_be_published(monkeypatch, missing):
+    monkeypatch.setenv('OLLAMA_API_KEY', 'fixture-secret')
+    monkeypatch.setattr(vision, 'image_bytes', lambda url: (b'fixture', 'image/jpeg'))
+    monkeypatch.setattr(vision.time, 'sleep', lambda _: None)
+    expression = {
+        'japanese': '読む', 'translation': '읽다',
+        'examples': [{'japanese': '本を読む。', 'translation': '책을 읽다.'}],
+    }
+    lesson = {'expressions': [expression], 'vocabulary': [{'japanese': '本', 'translation': '책'}]}
+    if missing == 'meaning':
+        expression['translation'] = ' '
+    elif missing == 'example':
+        expression['examples'] = []
+    elif missing == 'example_translation':
+        expression['examples'][0]['translation'] = ''
+    elif missing == 'vocabulary':
+        lesson['vocabulary'] = []
+    else:
+        lesson['uncertain_text'] = ['illegible example']
+
+    def post(url, **kwargs):
+        response = requests.Response()
+        response.status_code = 200
+        response._content = json.dumps({'message': {'content': json.dumps(lesson)}}).encode()
+        return response
+
+    monkeypatch.setattr(vision.requests, 'post', post)
+    with pytest.raises(ValueError, match='readable meanings, examples, and vocabulary'):
+        vision.extract(['image'])

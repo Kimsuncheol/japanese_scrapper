@@ -8,6 +8,7 @@ import requests
 
 from .lesson_notes import organize_lesson
 from .models import Lesson
+from .quality import complete_lesson
 from .source import image_bytes
 
 
@@ -40,7 +41,10 @@ def extract(urls):
             text = response.json()['message']['content'].strip()
             if text.startswith('```'):
                 text = text.split('\n', 1)[1].rsplit('```', 1)[0]
-            return organize_lesson(Lesson.model_validate_json(text).model_dump())
+            lesson = organize_lesson(Lesson.model_validate_json(text).model_dump())
+            if not complete_lesson(lesson):
+                raise ValueError('Lesson must contain readable meanings, examples, and vocabulary')
+            return lesson
         except requests.HTTPError as exc:
             if exc.response.status_code in {401, 402, 403, 429} or attempt == 2:
                 raise

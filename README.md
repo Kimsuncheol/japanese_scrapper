@@ -44,7 +44,7 @@ The included `render.yaml` configures a **Free** Flask web service. It serves ve
 3. In Render, choose **New → Blueprint**, connect that repository and apply `render.yaml`. Confirm the plan is Free. Enable automatic deployment on commits so each data update reaches the website.
 4. Open `/health`, `/`, and `/api/articles` to verify the deployment.
 
-The workflow requests ingestion daily at **23:00 Asia/Seoul on weekdays**, which is **14:00 UTC Monday–Friday**. GitHub Actions schedules are best-effort and can be delayed. Scheduled workflows run on the default branch; GitHub may disable inactive public-repository schedules after 60 days. Free runner availability depends on your GitHub plan and usage.
+The workflow requests ingestion daily at **23:00 Asia/Seoul every day**, which is **14:00 UTC every day**. GitHub Actions schedules are best-effort and can be delayed. Scheduled workflows run on the default branch; GitHub may disable inactive public-repository schedules after 60 days. Free runner availability depends on your GitHub plan and usage.
 
 Render Free sleeps after inactivity, loses filesystem changes on restart/redeploy, and provides no free persistent disk or free cron service. Therefore an in-process Flask scheduler cannot reliably meet this requirement. The external workflow commits its results to GitHub; Render redeploys them. A cold Render service can take time to respond. This architecture has no strict exactly-23:00 guarantee.
 
@@ -94,7 +94,7 @@ Tests mock upstream requests and verify archive pagination, Korean dates, full i
 
 ## Authorized latest-lesson transcription
 
-The weekday job now runs at 23:00 Asia/Seoul (`0 14 * * 1-5` UTC). It discovers
+The job runs every day at 23:00 Asia/Seoul (`0 14 * * *` UTC). It discovers
 the archive, then `--transcribe-latest` processes only the newest lesson when it
 is not already ready. It uses the existing GitHub `OLLAMA_API_KEY` secret and
 `OLLAMA_MODEL` variable (default `gemma4:31b`) with Ollama Cloud. Model usage
@@ -103,3 +103,5 @@ Discovery-only remains the default for local CLI runs. Failures stay retryable
 and fail the workflow; successful lessons preserve source images and model
 provenance, commit to the durable archive and synchronize to Firebase.
 GitHub scheduling is best-effort, not an exact-time guarantee.
+
+After the archive is pushed, the workflow starts the dedicated LinguaLoop PostgreSQL sync job. The importer uses publisher IDs and accepts ready lessons with readable meanings, translated examples, and vocabulary. It preserves complete catalog records and fills missing or incomplete ones. Check execution completion in Cloud Run.

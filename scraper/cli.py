@@ -4,6 +4,7 @@ from dotenv import load_dotenv
 from requests import RequestException
 
 from . import storage
+from .quality import complete_lesson
 from .source import SEOUL, discover
 
 
@@ -36,7 +37,7 @@ def main():
     print(f'Discovered {count} articles; archive {data["coverage"]["first_date"]} → {data["coverage"]["latest_date"]}', flush=True)
     if args.transcribe_latest and data['articles']:
         latest = data['articles'][0]
-        if latest.get('status') != 'ready':
+        if latest.get('status') != 'ready' or not complete_lesson(latest.get('lesson') or {}):
             from .batch import process
             result = process(data, [latest], workers=1)
             if result['failures']:

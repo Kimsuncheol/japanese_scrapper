@@ -94,6 +94,8 @@ Illustrative lesson shape (not an actual article response):
 }
 ```
 
+For newly transcribed lessons, `ready` requires readable Japanese expressions and Korean meanings, at least one example with Japanese text and a Korean translation, and vocabulary with Korean meanings. An incomplete extraction remains retryable with `status: "error"` and no newly published lesson. Earlier ready records may have empty optional sections.
+
 ### Coverage object
 
 After a complete discovery pass, `coverage` contains `discovered_at` (ISO 8601 timestamp with Seoul offset), `first_date` and `latest_date` (publication dates in the archive at the end of that pass, or `null` if empty), and `feed_count` (integer count of eligible entries yielded by that pass). An interrupted pass can add pending records to `articles` and increase `discovered` while `coverage` still reports the last complete pass. For example, a checkpointed pending article dated December 5 can appear in the response while `coverage.latest_date` still reports December 4. Transcription status is reported per article.
