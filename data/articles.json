@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "id": "PSBEY2HOZRFLHA6OMZ5TLODTCA",
+      "url": "https://www.chosun.com/national/nie/japanese/2026/12/11/PSBEY2HOZRFLHA6OMZ5TLODTCA/",
+      "date": "2026-12-11",
+      "title": "[입에 착착 붙는 일본어] 의사에게 진찰을 받다",
+      "status": "error",
+      "attempts": 1,
+      "images": [
+        "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/FZRQS5KA4NGSTJIKSJ2JDZ2AFQ.jpg"
+      ],
+      "error": "HTTPError"
+    },
+    {
       "id": "PYYQSI6QY5H5TNGZ75ZBJBI3JI",
       "url": "https://www.chosun.com/national/nie/japanese/2026/12/10/PYYQSI6QY5H5TNGZ75ZBJBI3JI/",
       "date": "2026-12-10",
@@ -329743,9 +329755,9 @@
     }
   ],
   "coverage": {
-    "discovered_at": "2026-12-10T23:12:06.141613+09:00",
+    "discovered_at": "2026-12-11T23:11:52.283148+09:00",
     "first_date": "2003-11-11",
-    "latest_date": "2026-12-10",
-    "feed_count": 5912
+    "latest_date": "2026-12-11",
+    "feed_count": 5910
   }
 }
