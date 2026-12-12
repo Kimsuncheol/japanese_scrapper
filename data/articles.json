@@ -5,12 +5,85 @@
       "url": "https://www.chosun.com/national/nie/japanese/2026/12/11/PSBEY2HOZRFLHA6OMZ5TLODTCA/",
       "date": "2026-12-11",
       "title": "[입에 착착 붙는 일본어] 의사에게 진찰을 받다",
-      "status": "error",
-      "attempts": 1,
+      "status": "ready",
+      "attempts": 2,
       "images": [
         "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/FZRQS5KA4NGSTJIKSJ2JDZ2AFQ.jpg"
       ],
-      "error": "HTTPError"
+      "lesson": {
+        "expressions": [
+          {
+            "japanese": "医者に診てもらう",
+            "reading": "いしゃにみてもらう",
+            "translation": "의사에게 진찰을 받다",
+            "explanation": "「医者に診てもらう」(의사에게 진찰을 받다)에서 「医者」는 ‘의사’, 「診る」는 ‘(환자를) 보다, 진찰하다’, 「～てもらう」는 ‘(남에게) ～해 받다, (남이) ～해 주다’라는 의미다.",
+            "examples": [
+              {
+                "japanese": "具合が悪いんですか。顔色がよくないですね。",
+                "reading": "ぐあいがわるいんですか。かおいろがよくないですね。",
+                "translation": "컨디션이 안 좋아요? 안색이 안 좋네요."
+              },
+              {
+                "japanese": "この頃ずっと微熱があるんです。",
+                "reading": "このごろずっとびねつがあるんです。",
+                "translation": "요즘 계속 미열이 있거든요."
+              },
+              {
+                "japanese": "それはいけませんね。早く医者に診てもらった方がいいですよ。",
+                "reading": "それはいけませんね。はやくいしゃにみてもらったほうがいいですよ。",
+                "translation": "그거 안 되겠네요. 빨리 의사에게 진찰을 받는 편이 좋겠어요."
+              }
+            ]
+          }
+        ],
+        "vocabulary": [
+          {
+            "japanese": "具合が悪い",
+            "reading": "ぐあいがわるい",
+            "translation": "건강 상태가[컨디션이] 좋지 않다",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "この頃",
+            "reading": "このごろ",
+            "translation": "요즘",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "ずっと",
+            "reading": "",
+            "translation": "쭉, 계속",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "いけない",
+            "reading": "",
+            "translation": "안 되다, 좋지 않다, 바람직하지 않다",
+            "explanation": "",
+            "examples": []
+          },
+          {
+            "japanese": "動詞のた形＋方がいい",
+            "reading": "ほうがいい",
+            "translation": "～하는 편[쪽]이 좋다",
+            "explanation": "",
+            "examples": []
+          }
+        ],
+        "notes": [
+          "具合が悪い (ぐあいがわるい) — 건강 상태가[컨디션이] 좋지 않다",
+          "この頃 (このごろ) — 요즘",
+          "ずっと — 쭉, 계속",
+          "いけない — 안 되다, 좋지 않다, 바람직하지 않다",
+          "動詞のた形＋方がいい (ほうがいい) — ～하는 편[쪽]이 좋다"
+        ],
+        "uncertain_text": []
+      },
+      "model": "ChatGPT (visual transcription)",
+      "processed_at": "2026-12-12T09:04:10.983170+09:00"
     },
     {
       "id": "PYYQSI6QY5H5TNGZ75ZBJBI3JI",
