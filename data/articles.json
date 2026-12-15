@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "id": "FGZT7CK2ZJHJHHWZVXFOV65REY",
+      "url": "https://www.chosun.com/national/nie/japanese/2026/12/15/FGZT7CK2ZJHJHHWZVXFOV65REY/",
+      "date": "2026-12-15",
+      "title": "[입에 착착 붙는 일본어] 의견에 차이가 있다",
+      "status": "error",
+      "attempts": 1,
+      "images": [
+        "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/4EI5JVQCFVAFVFBK5PYM3VFOWY.jpg"
+      ],
+      "error": "HTTPError"
+    },
+    {
       "id": "JNMFK4JQ6REI5NPIUKOCT7J5KA",
       "url": "https://www.chosun.com/national/nie/japanese/2026/12/14/JNMFK4JQ6REI5NPIUKOCT7J5KA/",
       "date": "2026-12-14",
@@ -329840,9 +329852,9 @@
     }
   ],
   "coverage": {
-    "discovered_at": "2026-12-14T23:04:56.851388+09:00",
+    "discovered_at": "2026-12-15T23:04:45.526298+09:00",
     "first_date": "2003-11-11",
-    "latest_date": "2026-12-14",
-    "feed_count": 5914
+    "latest_date": "2026-12-15",
+    "feed_count": 5915
   }
 }
