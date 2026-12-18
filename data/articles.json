@@ -1,6 +1,25 @@
 {
   "articles": [
     {
+      "id": "SQNWFRWMJVEV3ALE5OCQURIPHQ",
+      "url": "https://www.chosun.com/national/nie/japanese/2026/12/18/SQNWFRWMJVEV3ALE5OCQURIPHQ/",
+      "date": "2026-12-18",
+      "title": "[입에 착착 붙는 일본어] 분위기가 썰렁해지다",
+      "status": "error",
+      "attempts": 1,
+      "images": [
+        "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/4RPIDYED25BS3MUKIDSVP3GKP4.jpg"
+      ],
+      "error": "HTTPError"
+    },
+    {
+      "id": "3OF3UKPFGVAHPKIIPF3KW2QRBU",
+      "url": "https://www.chosun.com/national/nie/japanese/2026/12/17/3OF3UKPFGVAHPKIIPF3KW2QRBU/",
+      "date": "2026-12-17",
+      "title": "[입에 착착 붙는 일본어] (자기) 몸을 돌보지 않다, 몸을 내던져 행동하다",
+      "status": "pending"
+    },
+    {
       "id": "74DCIY53BNBVZNOB5WGTLBVMYU",
       "url": "https://www.chosun.com/national/nie/japanese/2026/12/16/74DCIY53BNBVZNOB5WGTLBVMYU/",
       "date": "2026-12-16",
@@ -329864,9 +329883,9 @@
     }
   ],
   "coverage": {
-    "discovered_at": "2026-12-17T23:04:16.836394+09:00",
+    "discovered_at": "2026-12-18T23:04:48.685893+09:00",
     "first_date": "2003-11-11",
-    "latest_date": "2026-12-16",
-    "feed_count": 5911
+    "latest_date": "2026-12-18",
+    "feed_count": 5916
   }
 }
