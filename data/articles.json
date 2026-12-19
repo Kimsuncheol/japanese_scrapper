@@ -6,7 +6,7 @@
       "date": "2026-12-18",
       "title": "[입에 착착 붙는 일본어] 분위기가 썰렁해지다",
       "status": "error",
-      "attempts": 1,
+      "attempts": 2,
       "images": [
         "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/4RPIDYED25BS3MUKIDSVP3GKP4.jpg"
       ],
@@ -329883,9 +329883,9 @@
     }
   ],
   "coverage": {
-    "discovered_at": "2026-12-18T23:04:48.685893+09:00",
+    "discovered_at": "2026-12-19T23:04:04.520687+09:00",
     "first_date": "2003-11-11",
     "latest_date": "2026-12-18",
-    "feed_count": 5916
+    "feed_count": 5918
   }
 }
