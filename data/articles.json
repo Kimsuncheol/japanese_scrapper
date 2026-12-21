@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "id": "Q43NIG2W3JHRRC5GHXR5WHKMC4",
+      "url": "https://www.chosun.com/national/nie/japanese/2026/12/21/Q43NIG2W3JHRRC5GHXR5WHKMC4/",
+      "date": "2026-12-21",
+      "title": "[입에 착착 붙는 일본어] 한 발 앞서 방어하다",
+      "status": "error",
+      "attempts": 1,
+      "images": [
+        "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/I2O2C47LHZE6HE6GY4ANPEW454.jpg"
+      ],
+      "error": "HTTPError"
+    },
+    {
       "id": "SQNWFRWMJVEV3ALE5OCQURIPHQ",
       "url": "https://www.chosun.com/national/nie/japanese/2026/12/18/SQNWFRWMJVEV3ALE5OCQURIPHQ/",
       "date": "2026-12-18",
@@ -329883,9 +329895,9 @@
     }
   ],
   "coverage": {
-    "discovered_at": "2026-12-20T23:04:11.529928+09:00",
+    "discovered_at": "2026-12-21T23:04:11.615750+09:00",
     "first_date": "2003-11-11",
-    "latest_date": "2026-12-18",
-    "feed_count": 5918
+    "latest_date": "2026-12-21",
+    "feed_count": 5919
   }
 }
