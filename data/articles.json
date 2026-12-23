@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "id": "XTTG7CLDHRF5FLSZIRDTSM5L2M",
+      "url": "https://www.chosun.com/national/nie/japanese/2026/12/23/XTTG7CLDHRF5FLSZIRDTSM5L2M/",
+      "date": "2026-12-23",
+      "title": "[입에 착착 붙는 일본어] 노후화가 진행되다",
+      "status": "error",
+      "attempts": 1,
+      "images": [
+        "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/T2COH6KMSZBSZO6DWVO6H3QDGU.jpg"
+      ],
+      "error": "HTTPError"
+    },
+    {
       "id": "WZKRNMMYAFBD5OXSW3Q2GCNQUI",
       "url": "https://www.chosun.com/national/nie/japanese/2026/12/22/WZKRNMMYAFBD5OXSW3Q2GCNQUI/",
       "date": "2026-12-22",
@@ -329907,9 +329919,9 @@
     }
   ],
   "coverage": {
-    "discovered_at": "2026-12-22T23:04:14.974789+09:00",
+    "discovered_at": "2026-12-23T23:04:12.157772+09:00",
     "first_date": "2003-11-11",
-    "latest_date": "2026-12-22",
-    "feed_count": 5920
+    "latest_date": "2026-12-23",
+    "feed_count": 5921
   }
 }
