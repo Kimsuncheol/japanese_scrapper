@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "id": "HPQ67GQICRC4VBUUU7UQI6N6CI",
+      "url": "https://www.chosun.com/national/nie/japanese/2026/12/24/HPQ67GQICRC4VBUUU7UQI6N6CI/",
+      "date": "2026-12-24",
+      "title": "[입에 착착 붙는 일본어] 메리 크리스마스",
+      "status": "error",
+      "attempts": 1,
+      "images": [
+        "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/NBDTV7F55BDE3KZOZ7O7KDQCGY.jpg"
+      ],
+      "error": "HTTPError"
+    },
+    {
       "id": "XTTG7CLDHRF5FLSZIRDTSM5L2M",
       "url": "https://www.chosun.com/national/nie/japanese/2026/12/23/XTTG7CLDHRF5FLSZIRDTSM5L2M/",
       "date": "2026-12-23",
@@ -329919,9 +329931,9 @@
     }
   ],
   "coverage": {
-    "discovered_at": "2026-12-23T23:04:12.157772+09:00",
+    "discovered_at": "2026-12-24T23:04:16.671237+09:00",
     "first_date": "2003-11-11",
-    "latest_date": "2026-12-23",
-    "feed_count": 5921
+    "latest_date": "2026-12-24",
+    "feed_count": 5922
   }
 }
