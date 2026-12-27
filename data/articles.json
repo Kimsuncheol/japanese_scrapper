@@ -6,7 +6,7 @@
       "date": "2026-12-24",
       "title": "[입에 착착 붙는 일본어] 메리 크리스마스",
       "status": "error",
-      "attempts": 3,
+      "attempts": 4,
       "images": [
         "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/NBDTV7F55BDE3KZOZ7O7KDQCGY.jpg"
       ],
@@ -329931,7 +329931,7 @@
     }
   ],
   "coverage": {
-    "discovered_at": "2026-12-26T23:04:03.349823+09:00",
+    "discovered_at": "2026-12-27T23:03:49.508476+09:00",
     "first_date": "2003-11-11",
     "latest_date": "2026-12-24",
     "feed_count": 5922
