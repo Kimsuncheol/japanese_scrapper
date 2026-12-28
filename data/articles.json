@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "id": "AYIZOKSVZBCZRNE7K6I5K5JPKY",
+      "url": "https://www.chosun.com/national/nie/japanese/2026/12/28/AYIZOKSVZBCZRNE7K6I5K5JPKY/",
+      "date": "2026-12-28",
+      "title": "[입에 착착 붙는 일본어] 편도선이 붓다",
+      "status": "error",
+      "attempts": 1,
+      "images": [
+        "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/2GH4RAJKTZFATJAOW2JYN3DEOI.jpg"
+      ],
+      "error": "HTTPError"
+    },
+    {
       "id": "HPQ67GQICRC4VBUUU7UQI6N6CI",
       "url": "https://www.chosun.com/national/nie/japanese/2026/12/24/HPQ67GQICRC4VBUUU7UQI6N6CI/",
       "date": "2026-12-24",
@@ -329931,9 +329943,9 @@
     }
   ],
   "coverage": {
-    "discovered_at": "2026-12-27T23:03:49.508476+09:00",
+    "discovered_at": "2026-12-28T23:04:21.847827+09:00",
     "first_date": "2003-11-11",
-    "latest_date": "2026-12-24",
-    "feed_count": 5922
+    "latest_date": "2026-12-28",
+    "feed_count": 5923
   }
 }
