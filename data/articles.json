@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "id": "SIIO7PXFIJFPLCF44T2EVOFMRY",
+      "url": "https://www.chosun.com/national/nie/japanese/2026/12/29/SIIO7PXFIJFPLCF44T2EVOFMRY/",
+      "date": "2026-12-29",
+      "title": "[입에 착착 붙는 일본어] 몸이 나른하다(찌뿌둥하다)",
+      "status": "error",
+      "attempts": 1,
+      "images": [
+        "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MIHKMDILEZDPVDJLG7FBC36AVY.jpg"
+      ],
+      "error": "HTTPError"
+    },
+    {
       "id": "AYIZOKSVZBCZRNE7K6I5K5JPKY",
       "url": "https://www.chosun.com/national/nie/japanese/2026/12/28/AYIZOKSVZBCZRNE7K6I5K5JPKY/",
       "date": "2026-12-28",
@@ -329943,9 +329955,9 @@
     }
   ],
   "coverage": {
-    "discovered_at": "2026-12-28T23:04:21.847827+09:00",
+    "discovered_at": "2026-12-29T23:04:24.190590+09:00",
     "first_date": "2003-11-11",
-    "latest_date": "2026-12-28",
-    "feed_count": 5923
+    "latest_date": "2026-12-29",
+    "feed_count": 5924
   }
 }
