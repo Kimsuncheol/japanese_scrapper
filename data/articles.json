@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "id": "EMLGXRMWANE3THCFWQB24SJXAA",
+      "url": "https://www.chosun.com/national/nie/japanese/2026/12/31/EMLGXRMWANE3THCFWQB24SJXAA/",
+      "date": "2026-12-31",
+      "title": "[입에 착착 붙는 일본어] 좋은 새해를 맞이하세요",
+      "status": "error",
+      "attempts": 1,
+      "images": [
+        "https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/4GKZAIFY2VHPVBRTI55QDHQ5VE.jpg"
+      ],
+      "error": "HTTPError"
+    },
+    {
       "id": "D6764ZNREND23HKEMWYOTRJVE4",
       "url": "https://www.chosun.com/national/nie/japanese/2026/12/30/D6764ZNREND23HKEMWYOTRJVE4/",
       "date": "2026-12-30",
@@ -329962,9 +329974,9 @@
     }
   ],
   "coverage": {
-    "discovered_at": "2026-12-29T23:04:24.190590+09:00",
+    "discovered_at": "2026-12-31T23:04:35.785216+09:00",
     "first_date": "2003-11-11",
-    "latest_date": "2026-12-29",
-    "feed_count": 5924
+    "latest_date": "2026-12-31",
+    "feed_count": 5926
   }
 }
